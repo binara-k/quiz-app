@@ -78,4 +78,4 @@ Through this project, I gained practical experience in:
 
 ## Author
 
-**Binara**
+**Binara Karunathilake**
