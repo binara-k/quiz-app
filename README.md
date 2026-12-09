@@ -2,6 +2,10 @@
 
 A simple and interactive web-based quiz application developed using HTML, CSS, and JavaScript. This application allows users to test their knowledge through multiple-choice questions and view their final score at the end of the quiz.
 
+## Application Screenshot
+
+![Quick Quiz App](screenshots/quiz-app.png)
+
 ## Features
 
 - **Multiple-Choice Questions:** Answer 10 predefined questions about web development, programming, and general knowledge.
@@ -33,6 +37,8 @@ Quiz-App/
 ├── index.html
 ├── style.css
 ├── script.js
+├── screenshots/
+│   └── quiz-app.png
 └── README.md
 ```
 
@@ -47,7 +53,7 @@ git clone https://github.com/binara-k/quiz-app.git
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd Quiz-App
+cd quiz-app
 ```
 
 ### 3. Run the Application
@@ -76,6 +82,6 @@ Through this project, I gained practical experience in:
 - Manipulating HTML elements using the DOM.
 - Implementing conditional logic and score tracking.
 
-## Author
+## Developer
 
 **Binara Karunathilake**
